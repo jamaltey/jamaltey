@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Jamal Teymurov</h1>
 <h3 align="center">A passionate fullstack developer from Azerbaijan</h3>
-<h4 aligh="center">
-    <a href="https://jamalteymurov.com">My Website</a>
+<h4 align="center">
+    <a href="https://jamalteymurov.com?utm_source=github&utm_medium=profile&utm_campaign=portfolio">My Website</a>
 </h4>
 
 <h3>Languages and Tools:</h3>
